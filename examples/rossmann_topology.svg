@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-58.0 -70.0 718.0 658.0" width="718" height="658" font-family="Helvetica,Arial,sans-serif">
+<defs>
+<linearGradient id="cap__A" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fcdf6e"/><stop offset="1" stop-color="#facc15"/></linearGradient>
+<linearGradient id="cap__B" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fcdf6e"/><stop offset="1" stop-color="#facc15"/></linearGradient>
+<linearGradient id="cap__C" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#99c999"/><stop offset="1" stop-color="#5aa85a"/></linearGradient>
+<linearGradient id="cap__D" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#99c999"/><stop offset="1" stop-color="#5aa85a"/></linearGradient>
+<linearGradient id="cap__E" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#99c999"/><stop offset="1" stop-color="#5aa85a"/></linearGradient>
+</defs>
+<rect x="-58.0" y="-70.0" width="718.0" height="658.0" fill="white"/>
+<rect x="50.0" y="62.0" width="250.0" height="279.0" rx="10" fill="#e0f2fe" fill-opacity="0.55" stroke="#0284c7"/>
+<text x="52.0" y="55.0" font-size="15" font-weight="bold" fill="#0284c7">N-terminal βαβ Rossmann half</text>
+<rect x="222.0" y="201.0" width="330.0" height="279.0" rx="10" fill="#fef3c7" fill-opacity="0.55" stroke="#d97706"/>
+<text x="224.0" y="194.0" font-size="15" font-weight="bold" fill="#d97706">C-terminal substrate-binding half</text>
+<path d="M261.0,217.0 L261.0,164.0" fill="none" stroke="#111" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M261.0,78.0 L261.0,50.0 L175.0,50.0 L175.0,325.0" fill="none" stroke="#111" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M175.0,217.0 L175.0,196.0 L89.0,196.0 L89.0,164.0" fill="none" stroke="#111" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M89.0,78.0 L89.0,325.0" fill="none" stroke="#111" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M89.0,217.0 L89.0,492.0 L261.0,492.0 L261.0,464.0" fill="none" stroke="#111" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="7 5"/>
+<path d="M261.0,378.0 L261.0,346.0 L347.0,346.0 L347.0,325.0" fill="none" stroke="#111" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M347.0,217.0 L347.0,464.0" fill="none" stroke="#111" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M347.0,378.0 L347.0,346.0 L433.0,346.0 L433.0,325.0" fill="none" stroke="#111" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M433.0,217.0 L433.0,464.0" fill="none" stroke="#111" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M433.0,378.0 L433.0,346.0 L519.0,346.0 L519.0,325.0" fill="none" stroke="#111" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M244.0,325.0 L244.0,243.0 L231.2,243.0 L261.0,217.0 L290.8,243.0 L278.0,243.0 L278.0,325.0 Z" fill="#facc15" stroke="#6b5d12" stroke-width="2"/>
+<text x="261.0" y="289.0" text-anchor="middle" font-size="15" font-weight="bold" fill="#1a1a1a">β1</text>
+<path d="M238.0,89.5 L238.0,152.5 A23.0,11.5 0 0 0 284.0,152.5 L284.0,89.5 Z" fill="#facc15" stroke="#2f6b2f" stroke-width="2"/>
+<ellipse cx="261.0" cy="89.5" rx="23.0" ry="11.5" fill="url(#cap__A)" stroke="#2f6b2f" stroke-width="2"/>
+<rect x="245.4" y="89.5" width="9.2" height="63.0" fill="white" fill-opacity="0.28"/>
+<text x="261.0" y="126.0" text-anchor="middle" font-size="15" font-weight="bold" fill="#1a1a1a">αA</text>
+<path d="M158.0,325.0 L158.0,243.0 L145.2,243.0 L175.0,217.0 L204.8,243.0 L192.0,243.0 L192.0,325.0 Z" fill="#facc15" stroke="#6b5d12" stroke-width="2"/>
+<text x="175.0" y="289.0" text-anchor="middle" font-size="15" font-weight="bold" fill="#1a1a1a">β2</text>
+<path d="M66.0,89.5 L66.0,152.5 A23.0,11.5 0 0 0 112.0,152.5 L112.0,89.5 Z" fill="#facc15" stroke="#2f6b2f" stroke-width="2"/>
+<ellipse cx="89.0" cy="89.5" rx="23.0" ry="11.5" fill="url(#cap__B)" stroke="#2f6b2f" stroke-width="2"/>
+<rect x="73.4" y="89.5" width="9.2" height="63.0" fill="white" fill-opacity="0.28"/>
+<text x="89.0" y="126.0" text-anchor="middle" font-size="15" font-weight="bold" fill="#1a1a1a">αB</text>
+<path d="M72.0,325.0 L72.0,243.0 L59.2,243.0 L89.0,217.0 L118.8,243.0 L106.0,243.0 L106.0,325.0 Z" fill="#facc15" stroke="#6b5d12" stroke-width="2"/>
+<text x="89.0" y="289.0" text-anchor="middle" font-size="15" font-weight="bold" fill="#1a1a1a">β3</text>
+<path d="M238.0,389.5 L238.0,452.5 A23.0,11.5 0 0 0 284.0,452.5 L284.0,389.5 Z" fill="#5aa85a" stroke="#2f6b2f" stroke-width="2"/>
+<ellipse cx="261.0" cy="389.5" rx="23.0" ry="11.5" fill="url(#cap__C)" stroke="#2f6b2f" stroke-width="2"/>
+<rect x="245.4" y="389.5" width="9.2" height="63.0" fill="white" fill-opacity="0.28"/>
+<text x="261.0" y="426.0" text-anchor="middle" font-size="15" font-weight="bold" fill="#1a1a1a">αC</text>
+<path d="M330.0,325.0 L330.0,243.0 L317.2,243.0 L347.0,217.0 L376.8,243.0 L364.0,243.0 L364.0,325.0 Z" fill="#f2d64b" stroke="#6b5d12" stroke-width="2"/>
+<text x="347.0" y="289.0" text-anchor="middle" font-size="15" font-weight="bold" fill="#1a1a1a">β4</text>
+<path d="M324.0,389.5 L324.0,452.5 A23.0,11.5 0 0 0 370.0,452.5 L370.0,389.5 Z" fill="#5aa85a" stroke="#2f6b2f" stroke-width="2"/>
+<ellipse cx="347.0" cy="389.5" rx="23.0" ry="11.5" fill="url(#cap__D)" stroke="#2f6b2f" stroke-width="2"/>
+<rect x="331.4" y="389.5" width="9.2" height="63.0" fill="white" fill-opacity="0.28"/>
+<text x="347.0" y="426.0" text-anchor="middle" font-size="15" font-weight="bold" fill="#1a1a1a">αD</text>
+<path d="M416.0,325.0 L416.0,243.0 L403.2,243.0 L433.0,217.0 L462.8,243.0 L450.0,243.0 L450.0,325.0 Z" fill="#f2d64b" stroke="#6b5d12" stroke-width="2"/>
+<text x="433.0" y="289.0" text-anchor="middle" font-size="15" font-weight="bold" fill="#1a1a1a">β5</text>
+<path d="M410.0,389.5 L410.0,452.5 A23.0,11.5 0 0 0 456.0,452.5 L456.0,389.5 Z" fill="#5aa85a" stroke="#2f6b2f" stroke-width="2"/>
+<ellipse cx="433.0" cy="389.5" rx="23.0" ry="11.5" fill="url(#cap__E)" stroke="#2f6b2f" stroke-width="2"/>
+<rect x="417.4" y="389.5" width="9.2" height="63.0" fill="white" fill-opacity="0.28"/>
+<text x="433.0" y="426.0" text-anchor="middle" font-size="15" font-weight="bold" fill="#1a1a1a">αE</text>
+<path d="M502.0,325.0 L502.0,243.0 L489.2,243.0 L519.0,217.0 L548.8,243.0 L536.0,243.0 L536.0,325.0 Z" fill="#f2d64b" stroke="#6b5d12" stroke-width="2"/>
+<text x="519.0" y="289.0" text-anchor="middle" font-size="15" font-weight="bold" fill="#1a1a1a">β6</text>
+<rect x="244.0" y="336.0" width="34" height="30" rx="4" fill="#4a7fd4" stroke="#222" stroke-width="1.5"/>
+<text x="261.0" y="357.0" text-anchor="middle" font-size="16" font-weight="bold" fill="#fff">N</text>
+<rect x="502.0" y="176.0" width="34" height="30" rx="4" fill="#d4663a" stroke="#222" stroke-width="1.5"/>
+<text x="519.0" y="197.0" text-anchor="middle" font-size="16" font-weight="bold" fill="#fff">C</text>
+<text x="261.0" y="205.0" text-anchor="middle" font-size="15" font-weight="bold" fill="#b5342f" stroke="white" stroke-width="3.5" paint-order="stroke">G10xGxxG</text>
+<text x="175.0" y="205.0" text-anchor="middle" font-size="15" font-weight="bold" fill="#b5342f" stroke="white" stroke-width="3.5" paint-order="stroke">D38</text>
+<text x="347.0" y="205.0" text-anchor="middle" font-size="15" font-weight="bold" fill="#b5342f" stroke="white" stroke-width="3.5" paint-order="stroke">Y101/K105</text>
+<text x="66.0" y="-44.0" font-size="19" font-weight="bold" fill="#111">Canonical Rossmann Dinucleotide-Binding Fold (β3–β2–β1–β4–β5–β6)</text>
+</svg>
