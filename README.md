@@ -12,6 +12,22 @@ loops or self-cleaving chains. `prottopo` separates **measurement** (reading fix
 `HELIX`/`SHEET` records and subsequence-matching resolved `CA` coordinates) from **declarative grid
 placement**, rendering live-text editable SVGs locally with zero required third-party dependencies.
 
+## Quick Demo (Input → Command → Output)
+
+| Step | Clickable sample file(s) | Format & contents |
+| :--- | :--- | :--- |
+| **Input** | [`examples/demo/rossmann_core.pdb`](examples/demo/rossmann_core.pdb) · [`examples/demo/mdh_family.fasta`](examples/demo/mdh_family.fasta) | Fixed-width PDB (`HELIX`/`SHEET` + disordered loop `60–62` + `NAD` cofactor) and aligned homolog FASTA |
+| **Runner** | [`examples/demo/run_demo.sh`](examples/demo/run_demo.sh) | Reproducible CLI draft → topology → MSA pipeline |
+| **Output** | [`examples/demo/rossmann_spec.json`](examples/demo/rossmann_spec.json) · [`rossmann_demo.svg`](examples/demo/rossmann_demo.svg) · [`mdh_msa_demo.svg`](examples/demo/mdh_msa_demo.svg) | Validated grid layout spec JSON, orthogonal-routed topology SVG, and ESPript-style MSA SVG |
+
+```bash
+prottopo draft examples/demo/rossmann_core.pdb --chain A -o examples/demo/rossmann_spec.json
+prottopo figure examples/demo/rossmann_spec.json -o examples/demo/rossmann_demo.svg
+prottopo msa examples/demo/mdh_family.fasta --pdb examples/demo/rossmann_core.pdb --ref-id EcMdh_ref --ref-chain A --legend -o examples/demo/mdh_msa_demo.svg
+```
+
+![prottopo CLI terminal run screenshot](examples/demo/terminal_demo.png)
+
 ## 1. Declarative topology figure (`topology_figure`)
 
 ![Rossmann-like alpha/beta fold topology with orthogonal connector routing](examples/rossmann_topology.svg)

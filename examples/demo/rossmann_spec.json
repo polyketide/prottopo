@@ -1,0 +1,73 @@
+{
+  "title": "rossmann_core",
+  "source": {
+    "pdb": "examples/demo/rossmann_core.pdb",
+    "chain": "A",
+    "ss_source": "pdb-records"
+  },
+  "elements": {
+    "S1": {
+      "kind": "strand",
+      "start": 2,
+      "end": 7,
+      "sheet": "A",
+      "direction": "up"
+    },
+    "S2": {
+      "kind": "strand",
+      "start": 28,
+      "end": 34,
+      "sheet": "A",
+      "direction": "up"
+    },
+    "S3": {
+      "kind": "strand",
+      "start": 68,
+      "end": 74,
+      "sheet": "A",
+      "direction": "down"
+    },
+    "H1": {
+      "kind": "helix",
+      "start": 11,
+      "end": 22
+    },
+    "H2": {
+      "kind": "helix",
+      "start": 41,
+      "end": 54
+    }
+  },
+  "layout": {
+    "S1": {
+      "row": 0,
+      "col": 0
+    },
+    "S2": {
+      "row": 0,
+      "col": 1
+    },
+    "S3": {
+      "row": 0,
+      "col": 2
+    },
+    "H1": {
+      "row": 1,
+      "col": 0
+    },
+    "H2": {
+      "row": 1,
+      "col": 1
+    }
+  },
+  "order": [
+    "S1",
+    "H1",
+    "S2",
+    "H2",
+    "S3"
+  ],
+  "regions": [],
+  "annotations": [],
+  "insets": []
+}

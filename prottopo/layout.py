@@ -185,7 +185,7 @@ def draft_spec(pdb_path: str, *, chain: str | None = None, strand_fmt: str = "S{
     src = ss.get("ss_source", "pdb-records")
     spec_body = {
         "title": title or os.path.splitext(os.path.basename(pdb_path))[0],
-        "source": {"pdb": os.path.abspath(pdb_path), "chain": chain or "(first)", "ss_source": src},
+        "source": {"pdb": str(pdb_path), "chain": chain or "(first)", "ss_source": src},
         "elements": elements, "layout": placement, "order": order,
         "regions": [], "annotations": [], "insets": []}
     if src != "pdb-records":
@@ -970,7 +970,7 @@ def topology_figure(spec, *, out_svg: str | None = None) -> dict:
             fh.write(svg)
     except OSError as exc:
         return {"ok": False, "error": f"write failed: {exc}", "note": "flag"}
-    res = {"ok": True, "svg": os.path.abspath(out), "n_elements": len(boxes),
+    res = {"ok": True, "svg": str(out), "n_elements": len(boxes),
            "n_connectors": len(routes), "n_regions": len(sp.get("regions") or []),
            "unrouted": unrouted,
            "note": ("Topology figure from a declarative spec: the grid and the names are the author's, "

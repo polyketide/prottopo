@@ -213,7 +213,7 @@ def topology_diagram(
         return {"ok": False, "error": f"write failed: {ex}", "note": "flag"}
     return {
         "ok": True,
-        "svg": os.path.abspath(out),
+        "svg": str(out),
         "n_helix": ss["n_helix"],
         "n_strand": ss["n_strand"],
         "note": (
