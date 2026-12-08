@@ -8,6 +8,7 @@ import tempfile
 from pathlib import Path
 
 from .layout import _orthogonal_only, draft_spec, ligand_contacts, topology_figure, validate_spec
+from .html_report import render_svg_report_html
 from .msa import msa_ss_figure
 from .topology import parse_ss, topology_diagram
 
@@ -93,6 +94,7 @@ def main(argv: list[str] | None = None) -> int:
     p_fig = sub.add_parser("figure", help="Render orthogonal-routed topology SVG from JSON/YAML spec.")
     p_fig.add_argument("spec", help="Path to JSON/YAML spec.")
     p_fig.add_argument("-o", "--out", required=True, help="Output SVG path.")
+    p_fig.add_argument("--html", default=None, help="Optional standalone interactive HTML output path.")
 
     p_diag = sub.add_parser("diagram", help="Render fast linear sheet-ordered schematic SVG from PDB.")
     p_diag.add_argument("pdb", help="Input PDB path.")
@@ -107,6 +109,7 @@ def main(argv: list[str] | None = None) -> int:
     p_msa.add_argument("--ref-chain", default=None, help="Reference chain(s), e.g. 'A' or 'A,B'.")
     p_msa.add_argument("--block", type=int, default=60, help="Columns per alignment block.")
     p_msa.add_argument("--legend", action="store_true", help="Draw conservation legend above alignment.")
+    p_msa.add_argument("--html", default=None, help="Optional standalone interactive HTML output path.")
 
     p_con = sub.add_parser("contacts", help="Rank HETATM ligand contacts to spec secondary-structure elements.")
     p_con.add_argument("pdb", help="Input PDB path.")
@@ -129,6 +132,8 @@ def main(argv: list[str] | None = None) -> int:
         return 0
     if args.cmd == "figure":
         res = topology_figure(args.spec, out_svg=args.out)
+        if args.html and res.get("ok"):
+            Path(args.html).write_text(render_svg_report_html("Declarative Protein Topology Report", Path(args.out).read_text(encoding="utf-8"), res), encoding="utf-8")
         print(json.dumps(res, indent=2, ensure_ascii=False))
         return 0 if res.get("ok") else 1
     if args.cmd == "diagram":
@@ -140,6 +145,8 @@ def main(argv: list[str] | None = None) -> int:
             args.fasta, args.out, pdb_path=args.pdb, ref_id=args.ref_id,
             ref_chain=args.ref_chain, block=args.block, legend=args.legend,
         )
+        if args.html and res.get("ok"):
+            Path(args.html).write_text(render_svg_report_html("ESPript-Style Annotated MSA Report", Path(args.out).read_text(encoding="utf-8"), res), encoding="utf-8")
         print(json.dumps(res, indent=2, ensure_ascii=False))
         return 0 if res.get("ok") else 1
     if args.cmd == "contacts":
